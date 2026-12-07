@@ -1,0 +1,6 @@
+build
+.vscode
+.venv
+input.txt
+scripts
+input.mp3
